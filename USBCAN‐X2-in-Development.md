@@ -1,0 +1,1 @@
+Since it is hard to find a vendor that sells a dual CAN bus interface with an STM32, I decided to create an open source solution called the [USBCAN-X2](https://github.com/karlyamashita/USBCAN-X2). This one uses a STM32G491CE and has dual FDCAN controllers.
