@@ -27,11 +27,11 @@ Here is an example where CAN1 is the Radio side and CAN2 is the vehicle side. Of
 <img width="875" height="200" alt="Image" src="https://github.com/user-attachments/assets/22e0ac3b-0854-4624-9137-8b44e754274e" />
 
 ### Firmware
-The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MHz external crystal.
-* Main system clock is 72MHz.
-* APB1 clock is at max 36MHz.
+The CAN Jammer firmware is based off the STM32F405RG microcontroller using a 8MHz external crystal.
+* Main system clock is 168MHz.
+* APB1 clock is at max 42MHz.
 * Uses only FIFO0 for CAN receive.
-  * The firmware uses a queue buffer for the CAN messges which is very efficient in buffering the CAN messages.
+  * The firmware uses a queue buffer for the CAN messages which is very efficient in buffering the CAN messages.
 * Uses a queue for CAN Tx messages.
   * Even if the 3 Tx mailboxes are full, the queue will efficiently buffer and then send the CAN messages when any of the mailboxes are empty.
 * The USB clock is the standard 48MHz
@@ -40,7 +40,7 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
 ### USBCAN
 Here is the image of the [PCAN dual open source](https://www.aliexpress.us/w/wholesale-pcan-dual-open-source.html) clone that is being sold on Aliexpress. They do have the same PCB with a Chinese brand microcontroller. But for this project, I am using the STM32F4 version. 
 
-<img width="2048" height="1368" alt="Image" src="https://github.com/user-attachments/assets/08322bde-015f-488e-a1a6-e60ca0565f6e" />
+<img alt="Image" src="https://github.com/user-attachments/assets/08322bde-015f-488e-a1a6-e60ca0565f6e" />
 
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
