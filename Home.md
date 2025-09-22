@@ -37,15 +37,10 @@ The CAN Jammer firmware is based off the STM32F105RB microcontroller using a 8MH
 * The USB clock is the standard 48MHz
   * The USB data is queued in a similar fashion like the CAN messages.
 
-### Hardware
-I'm using a USBCAN-2A. I've read on Hackaday.io that someone bought one and it had a STM32F407VET6. Unfortunately, mine came with an GD32F105RB by Gigadevice. However, I still wrote the FW for a STM32F105RB in STM32CubeIDE as I read that the code should run on the GD32F105RB with no issues. Well, I tried programming the GD32F105RB with the hex file in STM32Cube Programmer, but it did not run. I ended up replacing it with an STM32F105RB in which the FW ran just fine.
+### USBCAN
+Here is the image of the [PCAN dual open source](https://www.aliexpress.us/w/wholesale-pcan-dual-open-source.html) clone that is being sold on Aliexpress. They do have the same PCB with a Chinese brand microcontroller. But for this project, I am using the STM32F4 version. 
 
-<img alt="Image" src="https://github.com/user-attachments/assets/6f29a5ad-f88d-4a6a-a328-99a703d3165c" />
-
-### SWD header
-The pinout is shown in the picture. You can use an ST-LinkV2 to program it. I soldered a 5 pin connector to the PCB.
-
-<img alt="Image" src="https://github.com/user-attachments/assets/33eb07dc-eff8-4ee6-873e-59642ad3c16c" />
+<img width="2048" height="1368" alt="Image" src="https://github.com/user-attachments/assets/08322bde-015f-488e-a1a6-e60ca0565f6e" />
 
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
