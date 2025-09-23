@@ -7,7 +7,7 @@ The CAN Jammer is in development stage. Currently the FW will relay CAN messages
 * Block/pass ID's, depending on Relay mode.
 * Save/Load bit and byte filters.
 * Change datagrid to show hex values instead of binary values for bit manipulation as it takes up a lot of screen space.
-* ~~bit and byte manipulation.~~ Done. You can have up to 6 or 8 filters, for now. The number of filters are low priority.  
+* ~~Bit and byte manipulation.~~ Done. You can have up to 6 or 8 filters, for now. The number of filters are low priority.  
 
 ### *** Manufacturers *** 
 I'm looking for manufacturers that have dual CAN bus devices with one STM32 that allow users to flash their own Firmware on it. 
