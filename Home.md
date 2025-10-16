@@ -51,4 +51,4 @@ Here is the image of the [PCAN dual open source](https://www.aliexpress.us/w/who
 ### Software
 The CAN Jammer uses the [CAN-X](https://github.com/karlyamashita/CAN-X) software, which is in development stage.
 
-<img alt="Image" src="https://github.com/user-attachments/assets/4e5a880e-99f8-4b31-a96d-a88da3804681" />
+<img alt="Image" src="https://github.com/user-attachments/assets/2b85aa85-6375-4fb3-996a-d3171c219522" />
